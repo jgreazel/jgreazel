@@ -17,4 +17,4 @@ Engineering Manager at Worldwide Logistics: I lead three squads and still ship c
 
 **Stack:** C# · .NET · Angular · TypeScript · SQL Server · Azure · Terraform · GitHub Actions / Azure DevOps
 
-Des Moines, IA
+[LinkedIn](https://www.linkedin.com/in/jgreazel/) · Des Moines, IA
