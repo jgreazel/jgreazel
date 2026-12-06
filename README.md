@@ -1,0 +1,18 @@
+### Jonathan Greazel
+
+Full-stack software engineer and technical leader specializing in **C#/.NET, Azure, Angular, and developer platform enablement**.
+Engineering Manager at Worldwide Logistics: I lead three squads and still ship code every week.
+
+**What I'm focused on**
+
+- **Cloud modernization:** Azure Static Web Apps, Functions, Managed Identity and Entra, all provisioned with Terraform
+- **Internal developer tooling:** shared Angular UI component libraries, standardized CI/CD templates, golden-path repos
+- **AI-accelerated SDLC:** spec-driven development with GitHub Copilot and Claude Code, rolled out across teams
+
+**Featured work**
+
+- [**Guard Shack**](https://github.com/jgreazel/proto-2): open-source pool operations platform (admissions, season passes, concessions POS, lifeguard time clock), live in production at a municipal pool in Iowa. Next.js · tRPC · Prisma · TypeScript
+
+**Stack:** C# · .NET · Angular · TypeScript · SQL Server · Azure · Terraform · GitHub Actions / Azure DevOps
+
+Des Moines, IA
