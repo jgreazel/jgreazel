@@ -12,6 +12,8 @@ Engineering Manager at Worldwide Logistics: I lead three squads and still ship c
 **Featured work**
 
 - [**Guard Shack**](https://github.com/jgreazel/proto-2): open-source pool operations platform (admissions, season passes, concessions POS, lifeguard time clock), live in production at a municipal pool in Iowa. Next.js · tRPC · Prisma · TypeScript
+- [**ng-jg-ui**](https://github.com/jgreazel/ng-jg-ui): personal Angular component library with Storybook docs
+- [**engineering-lab**](https://github.com/jgreazel/engineering-lab): years of experiments in one place, across Go, C#, Ruby, Flutter, Next.js and vanilla JS
 
 **Stack:** C# · .NET · Angular · TypeScript · SQL Server · Azure · Terraform · GitHub Actions / Azure DevOps
 
